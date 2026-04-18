@@ -1,0 +1,75 @@
+
+.formulaire {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    background-color: #61892F;
+    width: 600px; 
+    height: 650px;
+    margin: 0 auto;
+    
+    border-radius: 15%;
+    border: 10px #86C232 solid;
+    
+
+}
+input {
+    background-color: #86C232;
+    border: none;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    margin: 4px 2px;
+    cursor: pointer;
+  }
+.lastname {
+    float: right;
+    margin: 0 auto;
+    font-family:'OCR A Std', monospace ;
+    font-size: large;
+
+}
+.firstname {
+    float: right;
+    margin: 0 auto;
+    font-family:'OCR A Std', monospace ;
+    font-size: large;
+}
+
+.nickname {
+    float: right;
+    margin: 0 auto;
+    font-family:'OCR A Std', monospace ;
+    font-size: large;
+}
+.password {
+    float: right;
+    margin: 0 auto;
+    font-family:'OCR A Std', monospace ;
+    font-size: large;
+}
+.city {
+    float: right;
+    margin: 0 auto;
+    font-family:'OCR A Std', monospace ;
+    font-size: large;
+    
+}
+.submit {
+    float: right;
+    margin: 0 auto; 
+    font-family:'OCR A Std', monospace ;
+    font-size: large;
+}
+.age {
+    float: right;
+    margin: 0 auto; 
+    font-family:'OCR A Std', monospace ;
+    font-size: large;
+}
+.pdp {
+    float: right;
+    margin: 0 auto; 
+    font-family:'OCR A Std', monospace ;
+    font-size: large;
+}

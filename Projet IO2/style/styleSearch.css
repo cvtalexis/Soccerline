@@ -1,0 +1,98 @@
+
+input {
+    background-color: #86C232;
+    border: none;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    margin: 4px 2px;
+    cursor: pointer;
+  }
+.user {
+    height: 70px;
+    display:flex;
+
+}
+.photo {
+    height: 70px ;
+    width: 70px;
+    
+    background-color: rgb(105, 90, 90);
+    border-radius: 50%;
+}
+.pdpImage {
+    height: 70px ;
+    width: 70px;
+    
+    background-color: rgb(105, 90, 90);
+    border-radius: 50%;
+}
+.pdpImage:hover {
+    height: 75px ;
+    width: 75px;
+}
+.nickname{
+    margin-left: 5px;
+    background-color: #474b4f;
+    width: 90%;
+
+}
+.nickname-text{
+    color: white;
+    padding-top: 20px;
+    float: left;
+    padding-left: 25px;
+    font-family: Noto Sans, sans-serif;
+    font-size: 170%;
+    
+    
+}
+/* .follow {
+    width: 150px;
+    height: 70px;
+    border-radius: 10%;
+    background-color: blueviolet;
+
+} */
+.follow {
+    width: 150px;
+    height: 70px;
+    border-radius: 10%;
+    background-color: blueviolet;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    font-size: 160%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Noto Sans, sans-serif;
+    margin: 0px 0px 0px 10px;
+    border: none;
+}
+form {
+    display: flex;
+}
+.search {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    width: 400px;
+    background-color: #61892F;
+    border-radius: 10%;
+    border: 6px #86C232 solid;
+}
+.nickname-input{
+    margin: 0 auto;
+
+}
+.rec {
+    margin: 0 auto;
+}
+.follow:hover {
+    background-color: rgb(176, 118, 230);
+    width: 98%;
+    height: 67px;
+}

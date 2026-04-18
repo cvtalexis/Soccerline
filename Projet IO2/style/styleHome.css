@@ -1,0 +1,104 @@
+
+header {
+    background-color: rgb(99, 98, 110);
+    height: 50px;
+
+    border:#2b2b2b 3px solid;
+
+}
+.acceuil {
+ height: 0;
+ font-family:'OCR A Std', monospace ;
+ font-weight: 500;
+ /* color: rgb(88, 19, 98); */
+ color: #86C232;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ float: left;
+ margin-top: 25px;
+}
+.options {
+    margin: 0 auto;
+    
+    height: 48px;
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    float: right;
+}
+.rechercher {
+    text-align: center;
+    padding-right: 20px;
+}
+.friends{
+    text-align: center;
+    margin-right: 18px;
+
+}
+.account {
+    text-align: center;
+    padding-right: 20px;
+
+}
+
+.SoccerLine {
+    display : flex;
+    width: 80%;
+    height: 13%;
+    background-color: #6B6E70;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+.titre {
+    margin: 0 auto;
+    margin-bottom: 10px;
+    
+    /* background-color: rgb(35, 166, 12);
+    border-radius: 40%;*/
+    height: 70px;
+    /*border: 3px black solid; */
+    
+}
+.add {
+    position: fixed;
+    top: 5;
+    right: 0;
+    border: 3px rgb(0, 0, 0) solid;
+    border-radius: 50%;
+    float: right;
+    margin: 0 auto;
+    background-color: chartreuse;
+    margin-right:  10px;
+    width: 90px;
+    height: 55px;
+}
+.icones {
+    margin-top: 7px;
+
+}
+.lettre {
+    margin-top: 17px;
+
+}
+footer {
+    background-color: rgb(66, 66, 211);
+    display: flex;
+}
+.footerFin {
+    margin:0 auto;
+}
+
+
+
+@media screen and (max-width: 720px){
+    .titre{
+        height: 100px;
+        width: 320px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+}

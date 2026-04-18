@@ -1,0 +1,87 @@
+.search {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    width: 400px;
+    background-color: #61892F;
+    border-radius: 10%;
+    border: 6px #86C232 solid;
+}
+.profil-header {
+    display: flex;
+    align-items: flex-start;
+    background-color: rgb(161, 166, 175);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.profil-image {
+    margin-right: 20px;
+}
+
+.profil-image img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profil-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.nickname-text {
+    margin-bottom: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: large;
+}
+
+.description {
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.info-item {
+    margin-right: 20px;
+    margin-top: 10px; 
+    margin-bottom: 10px; 
+}
+
+.follow {
+    width: 150px;
+    height: 70px;
+    border-radius: 10%;
+    background-color: blueviolet;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    font-size: 160%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Noto Sans, sans-serif;
+    margin: 10px 0px 0px 10px;
+    border: none;
+}
+
+.follow-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.followers-count {
+    font-size: 14px;
+    font-weight: bold;
+}
+

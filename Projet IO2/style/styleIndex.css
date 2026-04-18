@@ -1,0 +1,72 @@
+
+.box {
+    margin: 0 auto;
+    margin-top: 100px;
+    background-color: #61892F;
+    height: 300px;
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    border-radius: 50%;
+    border: #86C232 5px solid;
+}
+
+
+.boutonLogin{
+    
+	background: rgb(0, 0, 0);
+	color: #fff;
+	border: 1px solid #eee;
+	border-radius: 20px;
+	/* box-shadow: 5px 5px 5px #eee; */
+	text-shadow: none;
+    height: 75px;
+    width: 160px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.boutonLogin:hover {
+	background: rgb(147, 147, 147);
+	color: #fff;
+	border: 1px solid #eee;
+	border-radius: 20px;
+	/* box-shadow: 5px 5px 5px #ffffff; */
+	text-shadow: none;
+    height: 75px;
+    width: 160px;
+}
+.boutonSignup{
+    
+	background: rgb(0, 0, 0);
+	color: #fff;
+	border: 1px solid #eee;
+	border-radius: 20px;
+	/* box-shadow: 5px 5px 5px #eee; */
+	text-shadow: none;
+    height: 75px;
+    width: 160px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.boutonSignup:hover {
+	background: rgb(147, 147, 147);
+	color: #fff;
+	border: 1px solid #eee;
+	border-radius: 20px;
+	/* box-shadow: 5px 5px 5px #ffffff; */
+	text-shadow: none;
+    height: 75px;
+    width: 160px;
+}
+
+.titre {
+    margin: 0 auto;
+    text-align: center;
+}
+.lettre {
+    margin-top: 10px;
+}
+
+
+

@@ -1,0 +1,109 @@
+body {
+    background-color: #91b1e9;
+}
+input[type="radio"].res {
+    display: none;
+  }
+  input[type="radio"].res + label {
+    padding: 0.5rem 1rem;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    border-radius: 0.3rem;
+    color: #fff;
+    background-color: #7a7a7a;
+    border: 1px solid transparent;
+    transition: all 0.5s ease-in-out;
+  }
+  input[type="radio"].res.vic:hover + label {
+    background-color: #67d880;
+    border-color: #59c871;
+  }
+  input[type="radio"].res.vic:checked + label {
+    background-color: #3eb75a;
+    border-color: #31a84d;
+  }
+  input[type="radio"].res.def:hover + label {
+    background-color: #d54d5a;
+    border-color: #cd3141;
+  }
+  input[type="radio"].res.def:checked + label {
+    background-color: #d54d5a;
+    border-color: #d54d5a;
+  }
+  input[type="radio"].res.nul:checked +label {
+    background-color: #a74bdc;
+    border-color: #a74bdc;
+  }
+  input[type="radio"].res.nul:hover + label {
+    background-color: #b77bda;
+    border-color: #b77bda;
+  }
+
+  input[type="number"] {
+    font-size: 16px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    color: #555;
+    width: 80px;
+  }
+  
+  input[type="number"]:focus {
+    outline: none;
+    border-color: #66afe9;
+    box-shadow: 0 0 5px rgba(102,175,233,.6);
+  }
+.ballon-form {
+    position: flex;
+    background-color: #61892F;
+    border: 8px #86C232 solid;
+    height: 470px;
+    border-radius: 50%;
+}
+  .match {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+  }
+.score {
+    display: flex;
+    flex-wrap: wrap;
+}
+.score1,.score2 {
+    margin:0 auto;
+}
+.tiret {
+    margin: 0 auto;
+    margin-top: 7px;
+}
+
+.boutonSubmit{
+	background: #70879d;
+	color: #fff;
+	border: 1px solid #eee;
+	border-radius: 20px;
+	/* box-shadow: 5px 5px 5px #eee; */
+	text-shadow: none;
+    height: 35px;
+    width: 65px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.boutonSubmit:hover {
+	background: #486072;
+	color: #fff;
+	border: 1px solid #eee;
+	border-radius: 20px;
+	/* box-shadow: 5px 5px 5px #ffffff; */
+	text-shadow: none;
+    height: 40px;
+    width: 100px;
+}
+.descTitre {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #eee;
+    
+}

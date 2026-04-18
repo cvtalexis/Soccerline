@@ -1,0 +1,30 @@
+
+input {
+    background-color: #86C232;
+    border: none;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    margin: 4px 2px;
+    cursor: pointer;
+  }
+.login {
+    background-color: #61892F;
+    margin: 0 auto;
+    height: 300px;
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0 auto;
+    border: 3px #86C232 solid;
+    border-radius: 10%;
+    margin-top: 180px;
+}
+.nickname {
+    margin: 0 auto;
+}
+.submit {
+    margin: 0 auto;
+    margin-left: 70px;
+}
